@@ -1,5 +1,5 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Layout from "./Components/Layout";
+import Layout from "./components/Layout";
 import Dashboard from "./pages/Dashboard";
 import Complaints from "./pages/Complaints";
 import MapPage from "./pages/MapPage";
