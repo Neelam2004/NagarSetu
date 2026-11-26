@@ -1,16 +1,121 @@
-# React + Vite
+# 🏙️ NagarSetu – Smart Civic Complaint Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**NagarSetu** is a web-based civic complaint management platform designed to connect citizens with local administration. It allows users to report civic issues, track complaint status, and helps administrators manage and resolve complaints efficiently.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🚀 **[Visit NagarSetu – Live Website](https://nagar-setu-neelammalviya692-gmailcoms-projects.vercel.app/)**
 
-## React Compiler
+## 📌 Project Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+NagarSetu aims to make civic issue reporting easier, faster, and more transparent through a digital platform.
 
-## Expanding the ESLint configuration
+Citizens can submit complaints related to local issues, while administrators can monitor complaints, update their status, and manage civic problems through a dedicated dashboard.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Key Features
+
+- **User Portal:** Citizens can access the platform and submit civic complaints.
+- **Admin Portal:** Dedicated interface for administrators to manage complaints.
+- **Authentication:** Firebase Authentication for user login and signup.
+- **Complaint Management:** Submit, view, and manage civic complaints.
+- **Status Tracking:** Track complaints based on Pending and Resolved status.
+- **City Map:** Google Maps integration for location-based visualization.
+- **Dashboard:** Centralized overview of complaint information.
+- **Analytics:** Visual representation of complaint-related data.
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| JavaScript | Application functionality |
+| CSS | Styling and UI |
+| Firebase Authentication | User authentication |
+| Firebase Firestore | Database management |
+| Google Maps API | Map integration |
+| Recharts | Data visualization |
+| Vercel | Deployment and hosting |
+| Git & GitHub | Version control |
+
+## 📂 Project Structure
+
+```text
+NagarSetu/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── pages/
+│   ├── firebase.js
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## 🚀 Installation & Setup
+
+Follow these steps to run NagarSetu locally.
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/Neelam2004/NagarSetu.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd NagarSetu
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+**5. Open the application**
+
+Open the local URL displayed in your terminal.
+
+## 🔐 Backend & Database
+
+NagarSetu uses Firebase services for:
+
+- User authentication
+- Cloud Firestore database
+- Storing and managing complaint information
+
+Google Maps API is used for map-related functionality.
+
+## 🎯 Future Scope
+
+- Real-time complaint notifications
+- Advanced complaint tracking
+- More detailed analytics and reports
+- Improved admin management features
+- Enhanced security and role-based access control
+
+## 👩‍💻 Developer
+
+**Neelam Malviya**
+
+- GitHub: [Neelam2004](https://github.com/Neelam2004)
+- Project Repository: [NagarSetu](https://github.com/Neelam2004/NagarSetu)
+
+---
+
+<p align="center">
+  <b>Making Cities Better Through Technology 🌱</b>
+</p>
